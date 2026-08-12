@@ -1,0 +1,35 @@
+{
+  "protocol_version": "CAN-MM v2.2.2",
+  "draw_date": "2026-08-12",
+  "freeze_timestamp_et": "2026-08-12T01:20:18.722Z",
+  "ecosystem_scan": {
+    "google_trends": {
+      "status": "AVAILABLE",
+      "source_type": "RSS",
+      "endpoint_or_source": "trends.google.com/trending/rss?geo=US"
+    },
+    "youtube": {
+      "status": "AVAILABLE",
+      "source_type": "API",
+      "endpoint_or_source": "YouTube Data API v3",
+      "credential_status": "VALID"
+    },
+    "music": {
+      "status": "UNAVAILABLE",
+      "source_type": "API",
+      "endpoint_or_source": "Spotify Web API (Top 50 USA)",
+      "credential_status": "VALID"
+    }
+  },
+  "preview_google_trends": [
+    "1. real salt lake - juárez (Approximate search volume: 1000+)",
+    "2. mystics vs aces (Approximate search volume: 500+)",
+    "3. alex bregman (Approximate search volume: 500+)"
+  ],
+  "preview_youtube": [
+    "1. Larry June & Jhené Aiko - California Dream (Official Video) (Verifiable view count: 117361)",
+    "2. Verity | Official Trailer (Verifiable view count: 2048262)",
+    "3. KAI & SPEED HARDCORE MINECRAFT MARATHON ⛏️🧱 BEATING ALL BOSSES | DAY 4 PART 2 (Verifiable view count: 2231995)"
+  ],
+  "preview_spotify": []
+}

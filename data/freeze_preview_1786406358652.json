@@ -1,0 +1,35 @@
+{
+  "protocol_version": "CAN-PB v2.2.1",
+  "draw_date": "2026-08-10",
+  "freeze_timestamp_et": "2026-08-10T23:59:18.432Z",
+  "ecosystem_scan": {
+    "google_trends": {
+      "status": "AVAILABLE",
+      "source_type": "RSS",
+      "endpoint_or_source": "trends.google.com/trending/rss?geo=US"
+    },
+    "youtube": {
+      "status": "AVAILABLE",
+      "source_type": "API",
+      "endpoint_or_source": "YouTube Data API v3",
+      "credential_status": "VALID"
+    },
+    "music": {
+      "status": "UNAVAILABLE",
+      "source_type": "API",
+      "endpoint_or_source": "Spotify Web API (Top 50 USA)",
+      "credential_status": "VALID"
+    }
+  },
+  "preview_google_trends": [
+    "1. arthur fils (Approximate search volume: 500+)",
+    "2. mark ruffalo (Approximate search volume: 1000+)",
+    "3. brett baty (Approximate search volume: 500+)"
+  ],
+  "preview_youtube": [
+    "1. EL TAMARINDO (Verifiable view count: 54460)",
+    "2. Season 4: Heroes of Busan Official Trailer | Overwatch (Verifiable view count: 377746)",
+    "3. KAI & SPEED HARDCORE MINECRAFT MARATHON ⛏️🧱 BEATING ALL BOSSES | DAY 3 PART 2 (Verifiable view count: 2488649)"
+  ],
+  "preview_spotify": []
+}

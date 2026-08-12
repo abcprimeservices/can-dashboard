@@ -1,0 +1,35 @@
+{
+  "protocol_version": "CAN-PB v2.2.1",
+  "draw_date": "2026-08-10",
+  "freeze_timestamp_et": "2026-08-10T23:46:24.213Z",
+  "ecosystem_scan": {
+    "google_trends": {
+      "status": "AVAILABLE",
+      "source_type": "RSS",
+      "endpoint_or_source": "trends.google.com/trending/rss?geo=US"
+    },
+    "youtube": {
+      "status": "AVAILABLE",
+      "source_type": "API",
+      "endpoint_or_source": "YouTube Data API v3",
+      "credential_status": "VALID"
+    },
+    "music": {
+      "status": "UNAVAILABLE",
+      "source_type": "API",
+      "endpoint_or_source": "Spotify Web API (Top 50 USA)",
+      "credential_status": "MISSING"
+    }
+  },
+  "preview_google_trends": [
+    "1. mark ruffalo (Approximate search volume: 1000+)",
+    "2. brett baty (Approximate search volume: 500+)",
+    "3. reggie bannister (Approximate search volume: 500+)"
+  ],
+  "preview_youtube": [
+    "1. EL TAMARINDO (Verifiable view count: 53899)",
+    "2. Season 4: Heroes of Busan Official Trailer | Overwatch (Verifiable view count: 371918)",
+    "3. KAI & SPEED HARDCORE MINECRAFT MARATHON ⛏️🧱 BEATING ALL BOSSES | DAY 3 PART 2 (Verifiable view count: 2487202)"
+  ],
+  "preview_spotify": []
+}

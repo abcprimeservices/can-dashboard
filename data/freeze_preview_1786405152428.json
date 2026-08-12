@@ -1,0 +1,40 @@
+{
+  "protocol_version": "CAN-PB v2.2.1",
+  "draw_date": "2026-08-10",
+  "freeze_timestamp_et": "2026-08-10T23:39:12.250Z",
+  "ecosystem_scan": {
+    "youtube": {
+      "status": "AVAILABLE",
+      "source_type": "API",
+      "endpoint_or_source": "YouTube Data API v3 (chart=mostPopular)",
+      "credential_status": "VALID"
+    }
+  },
+  "preview_youtube_anchors": [
+    {
+      "rank": 1,
+      "title": "EL TAMARINDO",
+      "reach_evidence": "Verifiable view count: 53528"
+    },
+    {
+      "rank": 2,
+      "title": "Season 4: Heroes of Busan Official Trailer | Overwatch",
+      "reach_evidence": "Verifiable view count: 370690"
+    },
+    {
+      "rank": 3,
+      "title": "KAI & SPEED HARDCORE MINECRAFT MARATHON ⛏️🧱 BEATING ALL BOSSES | DAY 3 PART 2",
+      "reach_evidence": "Verifiable view count: 2485707"
+    },
+    {
+      "rank": 4,
+      "title": "Deep Glow Crystal",
+      "reach_evidence": "Verifiable view count: 269988"
+    },
+    {
+      "rank": 5,
+      "title": "No Man's Sky 10th Anniversary Trailer",
+      "reach_evidence": "Verifiable view count: 336642"
+    }
+  ]
+}
